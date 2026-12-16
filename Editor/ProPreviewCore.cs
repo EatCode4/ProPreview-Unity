@@ -435,7 +435,15 @@ namespace ProPreview.Editor
                 _gridMesh.SetIndices(idx, MeshTopology.Lines, 0);
             }
             float s = Mathf.Max(radius * 0.25f, 0.1f);
-            float y = _hasBounds ? _bounds.min.y : 0f;
+            // Ground: lowest point of the real meshes (ignores particle/trail bounds). No meshes = prefab origin.
+            float y = 0f; bool anyMesh = false; float minY = float.MaxValue;
+            foreach (var rend in _instance.GetComponentsInChildren<Renderer>())
+            {
+                if (!rend.enabled || !(rend is MeshRenderer || rend is SkinnedMeshRenderer)) continue;
+                if (rend.bounds.size.sqrMagnitude < 1e-6f) continue;
+                anyMesh = true; if (rend.bounds.min.y < minY) minY = rend.bounds.min.y;
+            }
+            if (anyMesh) y = minY;
             _pru.DrawMesh(_gridMesh, Matrix4x4.TRS(new Vector3(0, y, 0), Quaternion.identity, Vector3.one * s), _gridMat, 0);
         }
 
