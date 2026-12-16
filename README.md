@@ -10,7 +10,7 @@ Unity Editor tool: a better Inspector preview for prefabs and models.
 
 ## Install
 Package Manager > + > Add package from git URL:
-`https://github.com/EatCode4/ProPreview.git`
+`https://github.com/EatCode4/ProPreview-Unity.git`
 
 Or copy the `Editor` folder into `Assets/ProPreview/` in your project.
 
