@@ -2,6 +2,18 @@
 
 Unity Editor tool: a better Inspector preview for prefabs and models.
 
+## Screenshots
+
+**Particle effects** (play, loop, scrub, restart)
+
+![Particle preview](Documentation~/particle-preview.png)
+
+**3D models** (lit, orbit, grid, mesh stats)
+
+![Model preview](Documentation~/model-preview.png)
+
+## Features
+
 - 3D models, particle systems, Visual Effect Graph and UI prefabs
 - Play / Pause / Restart / Loop / speed / time scrubbing
 - Light, grid, skybox, background, camera lock, auto-orbit
