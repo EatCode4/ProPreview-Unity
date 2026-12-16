@@ -13,3 +13,8 @@ Package Manager > + > Add package from git URL:
 `https://github.com/EatCode4/ProPreview.git`
 
 Or copy the `Editor` folder into `Assets/ProPreview/` in your project.
+
+## Notes
+- Unity 6 (6000.0+), works with Built-in, URP and HDRP.
+- Independent, original project. Not affiliated with or derived from any commercial preview asset.
+- MIT licensed.
