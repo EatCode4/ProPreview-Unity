@@ -1,0 +1,7 @@
+{
+  "name": "com.eatcode4.propreview",
+  "version": "1.0.0",
+  "displayName": "Pro Preview",
+  "description": "Inspector preview for 3D models, particle effects, VFX and UI prefabs",
+  "unity": "6000.0"
+}
